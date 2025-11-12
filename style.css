@@ -1,0 +1,58 @@
+:root{
+    --Blue-500: hsl(215, 51%, 70%);
+    --Cyan-400: hsl(178, 100%, 50%);
+    --Blue-950: hsl(217, 54%, 11%);
+    --Blue-900: hsl(216, 50%, 16%);
+    --Blue-800: hsl(215, 32%, 27%);
+    --White: hsl(0, 0%, 100%);
+    --para-font:1.125rem;
+}
+
+*,
+*::before,
+*::after{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Outfit';
+    background-color: var(--Blue-950);
+    min-height: 100vh;
+}
+
+.main{
+    background-color: var(--Blue-900);
+}
+
+.main>img{
+    order: -1;
+}
+
+.main h1{
+    color: var(--White);
+}
+
+.main>p{
+    color: var(--Blue-500);
+    font-size: var(--para-font);
+}
+
+.currency p{
+    color: var(--Cyan-400);
+}
+
+.time-left{
+    color: var(--Blue-500);
+}
+
+.avatar p{
+    color: var(--Blue-500);
+}
+.avatar p span{
+    color: var(--White);
+}
+
+.attribution { font-size: 11px; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%); }
